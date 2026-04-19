@@ -22,13 +22,7 @@ An interactive, web-based Simon Says memory game designed to challenge pattern r
 * **CSS3:** For the game board layout and "glow" animations.
 * **JavaScript (ES6):** For game logic, event listeners, and sequence generation.
 
-## 📂 Installation
-If you want to run this project locally:
-1. Clone the repository:
-   ```bash
-  git clone [https://github.com/zu7452kh-hue/simon-says-game.git](https://github.com/zu7452kh-hue/simon-says-game.git)
-cd simon-says-game
-   ```
+
    
    
    
